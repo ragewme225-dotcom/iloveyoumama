@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Daddy Loves You So Much</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Faded background title -->
+  <div id="background-title">Daddy loves you so much</div>
+
+  <!-- Navigation tabs -->
+  <nav>
+    <button onclick="showPage('game')">💖 Game</button>
+    <button onclick="showPage('gallery')">📸 Gallery</button>
+  </nav>
+
+  <!-- Game Page -->
+  <div id="game" class="page">
+    <h1>100 Reasons Why I Love Boipelo</h1>
+    <p id="instruction">Tap Hello Kitty to unlock a reason!</p>
+    <div id="game-area">
+      <div id="compliment">Start tapping to see the magic ✨</div>
+      <div id="progress">Unlocked: 0 / 100</div>
+    </div>
+    <div id="celebration" class="hidden">
+      <h2>🎆 You’ve unlocked all my love, Boipelo! 🎆</h2>
+      <p>You are my gorgeous queen forever 💖</p>
+      <canvas id="fireworks"></canvas>
+    </div>
+  </div>
+
+  <!-- Gallery Page -->
+  <div id="gallery" class="page hidden">
+    <h1>Our Memories Together 💖</h1>
+    <div class="gallery-container">
+      <img src="images/photo1.jpg" alt="Boipelo and me">
+      <img src="images/photo2.jpg" alt="Boipelo and me">
+      <img src="images/photo3.jpg" alt="Boipelo and me">
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
